@@ -1,4 +1,4 @@
 # practice
 practice common problems
 
-Used for pacticing common leetcode problems
+Used for practicing common leetcode problems
